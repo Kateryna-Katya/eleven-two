@@ -18,98 +18,96 @@ $domainTitle = ucwords(str_replace('-', ' ', $domainSlug));
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>
-        <?= $domainTitle ?> — Экспертный консалтинг и стратегии роста
+        <?= $domainTitle ?> — AI-инструменты для реальных задач
     </title>
-<link rel="icon"
-    href="data:image/svg+xml,%3Csvg width='32' height='32' viewBox='0 0 32 32' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cdefs%3E%3ClinearGradient id='grad' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:%23635BFF;stop-opacity:1' /%3E%3Cstop offset='100%25' style='stop-color:%230A2540;stop-opacity:1' /%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M4 16H9L12 6L18 26L21 16H28' stroke='url(%23grad)' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='28' cy='16' r='3' fill='%23635BFF' /%3E%3C/svg%3E"
-    type="image/svg+xml">
+
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle cx=%2250%22 cy=%2250%22 r=%2245%22 fill=%22none%22 stroke=%22url(%23g)%22 stroke-width=%228%22/><defs><linearGradient id=%22g%22 x1=%220%22 y1=%220%22 x2=%221%22 y2=%221%22><stop offset=%220%25%22 stop-color=%22%23a855f7%22/><stop offset=%22100%25%22 stop-color=%22%233b82f6%22/></linearGradient></defs><path d=%22M30 50 Q50 20 70 50 T30 50%22 fill=%22url(%23g)%22 opacity=%220.8%22/></svg>">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Manrope:wght@500;800&display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Syne:wght@700;800&display=swap"
         rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
     <script src="https://unpkg.com/lucide@latest"></script>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
     <header class="header">
-        <div class="container header__container">
-            <a href="./#hero" class="logo">
-                <span class="logo__icon"></span>
-                <span class="logo__text">
-                    <?= $domainTitle ?>
-                </span>
-            </a>
-
+        <div class="container">
             <nav class="nav">
-                <ul class="nav__list">
-                    <li><a href="./#hero" class="nav__link">Главная</a></li>
-                    <li><a href="./#strategies" class="nav__link">Стратегии</a></li>
-                    <li><a href="./#expertise" class="nav__link">Экспертиза</a></li>
-                    <li><a href="./#insights" class="nav__link">Инсайты</a></li>
-                    <li><a href="./#reviews" class="nav__link">Отзывы</a></li>
+                <a href="./#hero" class="logo">
+                    <span class="logo-dot"></span>
+                    <?= $domainTitle ?>
+                </a>
+
+                <ul class="nav-list">
+                    <li><a href="./#hero" class="nav-link">Главная</a></li>
+                    <li><a href="./#features" class="nav-link">Возможности</a></li>
+                    <li><a href="./#how-it-works" class="nav-link">Как это работает</a></li>
+                    <li><a href="./#benefits" class="nav-link">Преимущества</a></li>
+                    <li><a href="./#faq" class="nav-link">Вопросы</a></li>
                 </ul>
+
+                <a href="./#contact" class="btn btn-primary">Связаться</a>
+
+<button class="burger" id="burger-menu" aria-label="Menu">
+    <span></span>
+    <span></span>
+    <span></span>
+</button>
             </nav>
-
-            <a href="./#contact" class="btn btn--outline header__cta">Связаться</a>
-
-            <button class="burger" aria-label="Menu">
-                <span></span>
-            </button>
         </div>
     </header>
-
 <main>
     <section class="pages">
         <div class="container">
             <h1>Отказ от ответственности (Дисклеймер)</h1>
 
             <p>
-                <strong>Общая информация:</strong> Все материалы, статьи и сведения,
-                опубликованные на сайте <strong><?= $domainTitle ?></strong>, носят исключительно
+                <strong>Общая информация:</strong> Все материалы, обучающие модули и сведения,
+                опубликованные на платформе <strong><?= $domainTitle ?></strong>, носят исключительно
                 информационно-ознакомительный характер. Они не являются и не должны
                 рассматриваться как персональная инвестиционная рекомендация,
-                профессиональный юридический или финансовый совет, публичная оферта или призыв к совершению
-                каких-либо финансовых операций.
+                профессиональный юридический или финансовый совет. Представленные AI-инструменты 
+                предназначены для оптимизации рабочих процессов и не гарантируют автоматического извлечения прибыли.
             </p>
 
             <p>
                 <strong>Отсутствие гарантий:</strong> Команда <strong><?= $domainTitle ?></strong> не дает никаких гарантий
-                относительно точности, полноты или актуальности представленной в блоге
-                информации. Любые упоминания потенциального карьерного роста, программ пассивного дохода или прошлых
-                результатов наших клиентов не гарантируют аналогичных результатов в будущем. 
-                Индивидуальные итоги вашей деятельности зависят от множества факторов, включая рыночные условия в Германии и ЕС, и могут существенно
-                отличаться от приведенных примеров.
+                относительно абсолютной точности или актуальности результатов, генерируемых нейросетями. 
+                Любые упоминания стратегий роста, программ пассивного дохода или прошлых
+                результатов наших пользователей не являются обещанием аналогичных итогов в будущем. 
+                Индивидуальные результаты зависят от ваших навыков, рыночных условий в Англии и ЕС, 
+                а также корректности применения предложенных методологий.
             </p>
 
             <p>
                 <strong>Ограничение ответственности:</strong> Администрация сайта <strong><?= $fullDomain ?></strong>,
                 его владельцы и аффилированные лица не несут ответственности за
                 любые прямые или косвенные убытки, решения или действия,
-                предпринятые вами на основе информации с этого ресурса. Вся
-                ответственность за использование предложенных методологий и возможные последствия
-                лежит исключительно на пользователе. Контент платформы <strong><?= $domainTitle ?></strong> собирается из
-                источников, которые считаются надежными и общедоступными на момент публикации.
+                предпринятые вами на основе данных с этого ресурса. Вся
+                ответственность за использование передовой цифровой инфраструктуры и возможные последствия
+                лежит исключительно на пользователе. Контент платформы <strong><?= $domainTitle ?></strong> 
+                базируется на текущих технологических стандартах 2026 года.
             </p>
 
             <p>
-                <strong>Предупреждение о рисках:</strong> Любая деятельность, направленная на
-                изменение финансового статуса или инвестиции в новые проекты, сопряжена с
-                определенным уровнем риска. Перед принятием
-                любых важных стратегических решений мы настоятельно рекомендуем провести
-                собственное исследование и проконсультироваться с квалифицированным
+                <strong>Предупреждение о рисках:</strong> Любое внедрение инновационных технологий в 
+                бизнес-процессы или финансовое планирование сопряжено с определенным уровнем риска. 
+                Перед принятием важных стратегических решений мы настоятельно рекомендуем провести
+                собственное исследование и, при необходимости, проконсультироваться с квалифицированным
                 независимым специалистом в соответствующей области.
             </p>
 
             <p>
                 <strong>Подтверждение пользователя:</strong> Продолжая использовать
-                сайт <strong><?= $domainTitle ?></strong>, вы подтверждаете, что вам исполнилось 18 лет, вы
-                действуете по собственной воле, полностью осознаете и принимаете все
-                упомянутые риски и условия данного отказа от ответственности.
+                сайт <strong><?= $domainTitle ?></strong>, вы подтверждаете, что полностью осознаете 
+                и принимаете все упомянутые условия данного отказа от ответственности. Доступ к платформе 
+                предоставляется лицам, достигшим 18 лет, на условиях «как есть».
             </p>
 
             <div class="pages-footer" style="margin-top: 50px; padding-top: 30px; border-top: 1px solid rgba(0,0,0,0.05);">
@@ -119,35 +117,31 @@ $domainTitle = ucwords(str_replace('-', ' ', $domainSlug));
     </section>
 </main>
 
-
-
-
-     <footer class="footer">
-        <div class="container footer__grid">
-            <div class="footer__col">
-                <a href="./#hero" class="logo footer__logo">
-                    <span class="logo__icon"></span>
-                    <span class="logo__text">
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col info">
+                    <a href="./#hero" class="logo footer-logo">
+                        <span class="logo-dot"></span>
                         <?= $domainTitle ?>
-                    </span>
-                </a>
-                <p class="footer__description">Технологии нового поколения для вашего бизнеса. Переосмыслите подход к
-                    развитию вместе с экспертной поддержкой.</p>
-            </div>
+                    </a>
+                    <p class="footer-desc">Технологии нового поколения, которые меняют правила игры и делают AI
+                        доступным для каждого.</p>
+                </div>
 
-            <div class="footer__col">
-                <h4 class="footer__title">Навигация</h4>
-                <ul class="footer__links">
-                    <li><a href="./#hero">Главная</a></li>
-                    <li><a href="./#strategies">Стратегии</a></li>
-                    <li><a href="./#expertise">Экспертиза</a></li>
-                    <li><a href="./#insights">Инсайты</a></li>
-                </ul>
-            </div>
+                <div class="footer-col">
+                    <h4>Навигация</h4>
+                    <ul class="footer-links">
+                        <li><a href="./#features">Возможности</a></li>
+                        <li><a href="./#how-it-works">Инструкции</a></li>
+                        <li><a href="./#benefits">Выгоды</a></li>
+                        <li><a href="./#faq">Помощь</a></li>
+                    </ul>
+                </div>
 
-            <div class="footer__col">
-                <h4 class="footer__title">Документы</h4>
-                <ul class="footer__links">
+                <div class="footer-col">
+                    <h4>Документы</h4>
+                    <ul class="footer-links">
                     <li><a href="./privacy.php">Privacy Policy</a></li>
                     <li><a href="./cookies.php">Cookie Policy</a></li>
                     <li><a href="./terms.php">Terms of Service</a></li>
@@ -155,51 +149,40 @@ $domainTitle = ucwords(str_replace('-', ' ', $domainSlug));
                     <li><a href="./disclaimer.php">Disclaimer</a></li>
                     <li><a href="./contact.php">Contact Us</a></li>
                     <li><a href="./personal-data-policy.php">Data Policy</a></li>
-                </ul>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Контакты</h4>
+                    <ul class="footer-contacts">
+                        <li><i data-lucide="phone" size="18"></i> +44 20 1187 0189</li>
+                        <li><i data-lucide="mail" size="18"></i> hello@
+                            <?= $fullDomain ?>
+                        </li>
+                        <li><i data-lucide="map-pin" size="18"></i> 85 Great Portland St, London, UK</li>
+                    </ul>
+                </div>
             </div>
 
-            <div class="footer__col">
-                <h4 class="footer__title">Контакты</h4>
-                <ul class="footer__contact">
-                    <li><i data-lucide="phone" class="icon-sm"></i> +390697639457</li>
-                    <li><i data-lucide="mail" class="icon-sm"></i> hello@
-                        <?= $fullDomain ?>
-                    </li>
-                    <li><i data-lucide="map-pin" class="icon-sm"></i> Kurfürstendamm 21, 10719 Berlin, Germany</li>
-                </ul>
+            <div class="footer-bottom">
+                <p>&copy; 2026
+                    <?= $domainTitle ?>. Все права защищены. Предложение активно только в странах ЕС.
+                </p>
             </div>
-        </div>
-        <div class="container footer__bottom">
-            <p>&copy; 2026
-                <?= $domainTitle ?>. Все права защищены. Предложение активно только в странах ЕС.
-            </p>
         </div>
     </footer>
-<div class="mobile-menu">
-    <button class="mobile-menu__close"><i data-lucide="x"></i></button>
-    <ul class="mobile-menu__list">
-        <li><a href="./#hero" class="mobile-menu__link">Главная</a></li>
-        <li><a href="./#strategies" class="mobile-menu__link">Стратегии</a></li>
-        <li><a href="./#expertise" class="mobile-menu__link">Экспертиза</a></li>
-        <li><a href="./#insights" class="mobile-menu__link">Инсайты</a></li>
-        <li><a href="./#reviews" class="mobile-menu__link">Отзывы</a></li>
-        <li><a href="./#contact" class="btn btn--primary">Связаться</a></li>
-    </ul>
-</div>
-
 <div id="cookie-popup" class="cookie-popup">
-    <div class="cookie-popup__content">
+    <div class="cookie-content">
+        <i data-lucide="cookie"></i>
         <p>Этот сайт использует cookies для улучшения работы. Подробнее — в нашей <a href="./cookies.php">Cookie
                 политике</a>.</p>
-        <button id="cookie-accept" class="btn btn--accent-sm">Принять</button>
+        <button id="cookie-accept" class="btn btn-primary">Принять</button>
     </div>
 </div>
-<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-    <script type="module" src="script.js"></script>    
- 
-    
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="script.js"></script>
 </body>
 
 </html>
